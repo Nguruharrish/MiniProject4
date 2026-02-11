@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+.env
+*.pyc
+*.pyo
+.DS_Store
+.ipynb_checkpoints/
+data/cleaned/encoded_data.csv
